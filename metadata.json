@@ -1,0 +1,6 @@
+{
+  "name": "LockIn",
+  "description": "A real app blocker. No skip button. Strict Mode blocks app settings and uninstallation during active sessions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
